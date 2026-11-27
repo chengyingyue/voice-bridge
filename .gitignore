@@ -9,6 +9,9 @@ venv/
 voice_bridge_url.txt
 voice_bridge_qr.png
 
+# WorkBuddy 工作区数据（本地记忆，不入库）
+.workbuddy/
+
 # 系统文件
 .DS_Store
 Thumbs.db
