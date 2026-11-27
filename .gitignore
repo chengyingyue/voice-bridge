@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时生成（含随机令牌，不要入库）
+voice_bridge_url.txt
+voice_bridge_qr.png
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
